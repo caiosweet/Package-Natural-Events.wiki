@@ -18,9 +18,27 @@ Welcome to the Package-Natural-Events wiki!
 
 [SSH & Web Terminal](https://github.com/hassio-addons/addon-ssh)
 
+## Lovelace Custom Cards
+
+[lovelace-card-tools](https://github.com/thomasloven/lovelace-card-tools)
+
+[lovelace-auto-entities](https://github.com/thomasloven/lovelace-auto-entities)
+
+[lovelace-card-mod](https://github.com/thomasloven/lovelace-card-mod)
+
+[lovelace-fold-entity-row](https://github.com/thomasloven/lovelace-fold-entity-row)
+
+[vertical-stack-in-card](https://github.com/ofekashery/vertical-stack-in-card)
+
+[lovelace-paper-buttons-row](https://github.com/jcwillox/lovelace-paper-buttons-row)
+
 ### Optional
-[Blitzortung](https://github.com/mrk-its/homeassistant-blitzortung)
 Not yet implemented in the package
+
+[Blitzortung](https://github.com/mrk-its/homeassistant-blitzortung)
+
+
+[text-divider-row](https://github.com/custom-cards/text-divider-row)
 
 ## Configuration secrets.yaml
 
