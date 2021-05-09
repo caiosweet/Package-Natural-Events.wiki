@@ -54,8 +54,8 @@ pkg_natural_events_alexa: media_player.sala,media_player.studio
 pkg_natural_events_service_tts: tts.google_translate_say
 
 ## DND TTS (Orario Non Disturbare - Per script.notify_hub)
-pkg_natural_events_dnd_start: 23:00
-pkg_natural_events_dnd_stop: 07:00
+pkg_natural_events_dnd_start: "23:00"
+pkg_natural_events_dnd_stop: "07:00"
 
 ## FOLDER DOWLOADS [Se la cambi, ricorda di farlo anche in lovelace!]
 pkg_natural_events_download_dir: "/config/www/hassiohelp/downloads/"
