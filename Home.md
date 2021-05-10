@@ -47,11 +47,11 @@ Not yet implemented in the package
 ## EXAMPLE NATURAL EVENTS SECRETS FILE
 ###########################################################
 ## DEFAULT
-pkg_natural_events_script: script.notify_hub
-pkg_natural_events_notify: telegram
-pkg_natural_events_google: media_player.red,media_player.black,media_player.black_due
-pkg_natural_events_alexa: media_player.sala,media_player.studio
-pkg_natural_events_service_tts: tts.google_translate_say
+pkg_natural_events_script: "script.notify_hub"
+pkg_natural_events_notify: "telegram"
+pkg_natural_events_google: "media_player.red,media_player.black,media_player.black_due"
+pkg_natural_events_alexa: "media_player.sala,media_player.studio"
+pkg_natural_events_service_tts: "tts.google_translate_say"
 
 ## DND TTS (Orario Non Disturbare - Per script.notify_hub)
 pkg_natural_events_dnd_start: "23:00"
@@ -67,9 +67,9 @@ pkg_natural_events_radius_geoalert: 1000000 # Metri
 pkg_natural_events_radius_meteoalert: 25000 # Metri
 pkg_natural_events_magnitude: 2.0
 pkg_natural_events_radius_quake: 1000 # Km
-pkg_natural_events_meteoalarm_region: Lazio
-pkg_natural_events_meteoalarm_custom_id: IT012-Lazio
-pkg_natural_events_burze_api_key: x123456789012xx12xxx12aa345bb6c67890d12e
+pkg_natural_events_meteoalarm_region: "Lazio"
+pkg_natural_events_meteoalarm_custom_id: "IT012-Lazio"
+pkg_natural_events_burze_api_key: "x123456789012xx12xxx12aa345bb6c67890d12e"
 pkg_natural_events_radius_burze: 25 # Km
 pkg_natural_events_istat: "058091"
 ```
@@ -89,6 +89,7 @@ pkg_natural_events_service_tts: >
   tts.{{states('input_select.tts_notify')|lower
   |replace(' ','_')|replace('google','google_translate')
   |replace('reverso','reversotts_say')|default('google_translate_say')}}
+
 ## DND TTS (Orario Non Disturbare - Per script.notify_hub)
 pkg_natural_events_dnd_start: "input_datetime.dnd_start_weekdays"
 pkg_natural_events_dnd_stop: "input_datetime.dnd_end_weekdays"
@@ -99,13 +100,13 @@ pkg_natural_events_download_dir: "/config/www/hassiohelp/downloads/"
 ## CONFIGURATION
 pkg_natural_events_latitude_home: 41.9109
 pkg_natural_events_longitude_home: 12.4818
-pkg_natural_events_radius_geoalert: 1000000 # Metri
+pkg_natural_events_radius_geoalert: 50000 # Metri
 pkg_natural_events_radius_meteoalert: 25000 # Metri
-pkg_natural_events_magnitude: 2.0
-pkg_natural_events_radius_quake: 1000 # Km
-pkg_natural_events_meteoalarm_region: Lazio
-pkg_natural_events_meteoalarm_custom_id: IT012-Lazio
-pkg_natural_events_burze_api_key: x123456789012xx12xxx12aa345bb6c67890d12e
+pkg_natural_events_magnitude: 3
+pkg_natural_events_radius_quake: 300 # Km
+pkg_natural_events_meteoalarm_region: "Lazio"
+pkg_natural_events_meteoalarm_custom_id: "IT012-Lazio"
+pkg_natural_events_burze_api_key: "x123456789012xx12xxx12aa345bb6c67890d12e"
 pkg_natural_events_radius_burze: 25 # Km
 pkg_natural_events_istat: "058091"
 ```
