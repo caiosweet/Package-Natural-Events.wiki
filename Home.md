@@ -110,3 +110,21 @@ pkg_natural_events_burze_api_key: "x123456789012xx12xxx12aa345bb6c67890d12e"
 pkg_natural_events_radius_burze: 25 # Km
 pkg_natural_events_istat: "058091"
 ```
+
+
+N.B
+`pkg_natural_events_script: "{{states('input_select.centro_notifiche')}}"`
+
+This is a selector I made myself, to change scripts on the fly and test them.
+
+``` 
+input_select:
+  centro_notifiche:
+    options:
+      - script.my_notify
+      - script.notify_hub
+```
+
+If you just want to use the "Centro Notifiche" (Notifier App) script only, obviously it goes like this:
+
+`pkg_natural_events_script: "script.my_notify"`
