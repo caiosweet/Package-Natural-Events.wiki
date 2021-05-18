@@ -128,3 +128,26 @@ input_select:
 If you just want to use the "Centro Notifiche" (Notifier App) script only, obviously it goes like this:
 
 `pkg_natural_events_script: "script.my_notify"`
+
+# Work in progress
+
+## SCRIPT INTERNAL (script.notify_hub)
+
+```
+service: script.notify_hub
+data:
+  title: <title for the notification>
+  message: <message>
+  notify: <notify or more then one service notificstion> (next release)
+  url: <url for send a photo>
+  file: <file for send a photo>
+  link: <URLs format in markdown for link with alias>
+  alexa: <bool/dict>
+    message: <message> or message_tts: <message>
+    media_player: <media_playeror or more then one media player>
+    audio: <From Alexa Skills Kit Sound Library for send initial sound>
+  google: <bool/dict>
+    message: <message> or message_tts: <message>
+    media_player: <media_player or more then one media player>
+    audio: <audio url file for send initial sound>
+```
