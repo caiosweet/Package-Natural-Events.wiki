@@ -71,7 +71,6 @@ pkg_natural_events_meteoalarm_region: "Lazio"
 pkg_natural_events_meteoalarm_custom_id: "IT012-Lazio"
 pkg_natural_events_burze_api_key: "x123456789012xx12xxx12aa345bb6c67890d12e"
 pkg_natural_events_radius_burze: 25 # Km
-pkg_natural_events_istat: "058091"
 ```
 
 ## Antoher exaple
@@ -108,7 +107,6 @@ pkg_natural_events_meteoalarm_region: "Lazio"
 pkg_natural_events_meteoalarm_custom_id: "IT012-Lazio"
 pkg_natural_events_burze_api_key: "x123456789012xx12xxx12aa345bb6c67890d12e"
 pkg_natural_events_radius_burze: 25 # Km
-pkg_natural_events_istat: "058091"
 ```
 
 
