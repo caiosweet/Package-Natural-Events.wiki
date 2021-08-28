@@ -149,3 +149,17 @@ data:
     media_player: <media_player or more then one media player>
     audio: <audio url file for send initial sound>
 ```
+
+## Download button package
+```yaml
+type: button
+tap_action:
+  action: call-service
+  service: hassio.addon_stdin
+  service_data:
+    addon: a0d7b954_ssh
+    input: >-
+      wget -N
+      https://raw.githubusercontent.com/caiosweet/Package-Natural-Events/main/config/packages/natural_events.yaml
+      -P /config/packages/
+```
