@@ -16,8 +16,6 @@ Welcome to the Package-Natural-Events wiki!
 
 [HACS (Home Assistant Community Store)](https://github.com/hacs/integration)
 
-[SSH & Web Terminal](https://github.com/hassio-addons/addon-ssh)
-
 ## Lovelace Custom Cards
 
 [lovelace-card-tools](https://github.com/thomasloven/lovelace-card-tools)
@@ -31,6 +29,8 @@ Welcome to the Package-Natural-Events wiki!
 [vertical-stack-in-card](https://github.com/ofekashery/vertical-stack-in-card)
 
 [lovelace-paper-buttons-row](https://github.com/jcwillox/lovelace-paper-buttons-row)
+
+[config-template-card](https://github.com/iantrich/config-template-card)
 
 ### Optional
 Not yet implemented in the package
@@ -150,16 +150,9 @@ data:
     audio: <audio url file for send initial sound>
 ```
 
-## Download button package
+## Download package
 ```yaml
-type: button
-tap_action:
-  action: call-service
-  service: hassio.addon_stdin
-  service_data:
-    addon: a0d7b954_ssh
-    input: >-
-      wget -N
-      https://raw.githubusercontent.com/caiosweet/Package-Natural-Events/main/config/packages/natural_events.yaml
-      -P /config/packages/
+wget -N
+https://raw.githubusercontent.com/caiosweet/Package-Natural-Events/main/config/packages/natural_events.yaml
+-P /config/packages/
 ```
